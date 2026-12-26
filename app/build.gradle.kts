@@ -119,7 +119,7 @@ android {
             }
         }
         buildConfigField("String", "buildKPV", "\"$kernelPatchVersion\"")
-        base.archivesName = "GundamSU_${managerVersionCode}_${managerVersionName}_${branchName}"
+        base.archivesName = "FishSU_${managerVersionCode}_${managerVersionName}_${branchName}"
     }
 
     compileOptions {

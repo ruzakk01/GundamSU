@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">GundamSU</string>
+    <string name="app_name" translatable="false">FishSU</string>
 
     <string name="home">Home</string>
 
@@ -57,8 +57,8 @@
     <string name="settings_check_update">Check for updates</string>
     <string name="settings_check_update_summary">Automatically check for updates when opening the app</string>
 
-    <string name="home_learn_apatch">Learn GundamSU</string>
-    <string name="home_click_to_learn_apatch">Learn about the features of GundamSU and how to use</string>
+    <string name="home_learn_apatch">Learn FishSU</string>
+    <string name="home_click_to_learn_apatch">Learn about the features of FishSU and how to use</string>
 
     <string name="about_source_code"><![CDATA[<p>View source code at %1$s<p/>Join our %2$s channel<p/>Join our %3$s group]]></string>
     <string name="send_log">Send logs</string>
@@ -140,7 +140,7 @@
     <string name="home_system_version">System version</string>
     <string name="home_kpatch_version">KernelPatch version</string>
     <string name="home_su_path">Executable su</string>
-    <string name="home_apatch_version">GundamSU version</string>
+    <string name="home_apatch_version">FishSU version</string>
 
     <string name="kpm">KPModule</string>
     <string name="kpm_kp_not_installed">KernelPatch not installed</string>
@@ -194,7 +194,7 @@
     <string name="su_selinux_via_hook">Bypass via hook</string>
     <string name="su_pkg_excluded_label">Exclude</string>
     <string name="su_pkg_excluded_setting_title">Exclude modifications</string>
-    <string name="su_pkg_excluded_setting_summary">Enabling this option will allow GundamSU to restore any files modified by the modules of this app.</string>
+    <string name="su_pkg_excluded_setting_summary">Enabling this option will allow FishSU to restore any files modified by the modules of this app.</string>
     <string name="su_show_system_apps">Show system apps</string>
     <string name="su_hide_system_apps">Hide system apps</string>
     <string name="su_refresh">Refresh</string>
@@ -231,7 +231,7 @@
     <string name="meta_module_removed">module not mounted, because metamodule being delete</string>
     <string name="no_meta_module_installed">module not mounted, because metamodule not installed</string>
 
-    <string name="hide_apatch_manager">Hide GundamSU Manager</string>
+    <string name="hide_apatch_manager">Hide FishSU Manager</string>
     <string name="hide_apatch_manager_summary">Install a proxy app with a random package ID and custom app label</string>
     <string name="hide_apatch_dialog_new_manager_name">New manager name</string>
     <string name="hide_apatch_dialog_summary">It will be used as the new app label shown in launcher</string>
@@ -395,8 +395,8 @@
     <string name="about_telegram_group_summary">Join our community for discussions</string>
     <string name="settings_jailbreak_reboot_warning">"You are in jailbreak mode. Rebooting will lose root access, and you will have to jailbreak again after the device starts up. Reboot anyway?"</string>
     <string name="settings_ui_name_miuix">Miuix</string>
-    <string name="settings_ui_name_apatch">GundamSU</string>
-    <string name="settings_ui_mode_apatch_summary">GundamSU default interface</string>
+    <string name="settings_ui_name_apatch">FishSU</string>
+    <string name="settings_ui_mode_apatch_summary">FishSU default interface</string>
     <string name="mode_select_page_ota_url">Extract &amp; Patch from OTA URL</string>
     <string name="mode_install_method_ota_url_summary">Extract boot image from an OTA URL and patch directly</string>
     <string name="action_enter_ota_url">Enter OTA URL</string>
@@ -410,4 +410,6 @@
     <string name="patch_error_title">!!Error!!</string>
     <string name="webui_download_complete">Downloaded %1$s</string>
     <string name="webui_download_failed">Download failed: %1$s</string>
+    <string name="about_report_bug">Report Bug/Error</string>
+    <string name="about_report_bug_summary">Send bug or error reports to the developer</string>
 </resources>

@@ -135,7 +135,7 @@ internal fun AboutScreenAPatch() {
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     APButton(
-                        onClick = { uriHandler.openUri("https://t.me/APatchChannel") },
+                        onClick = { uriHandler.openUri("https://t.me/kaitoyui112") },
                         variant = APButtonVariant.Tonal,
                         modifier = Modifier.weight(1f),
                     ) {
@@ -146,7 +146,7 @@ internal fun AboutScreenAPatch() {
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         APText(
-                            text = stringResource(id = R.string.about_telegram_channel),
+                            text = stringResource(id = R.string.about_report_bug),
                             style = APatchTheme.typography.labelLarge,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
@@ -154,7 +154,7 @@ internal fun AboutScreenAPatch() {
                     }
 
                     APButton(
-                        onClick = { uriHandler.openUri("https://t.me/apatch_discuss") },
+                        onClick = { uriHandler.openUri("https://t.me/+6k3jL5KTjD0zODk1") },
                         variant = APButtonVariant.Tonal,
                         modifier = Modifier.weight(1f),
                     ) {

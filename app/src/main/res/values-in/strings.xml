@@ -5,7 +5,7 @@
     <string name="android_patch">AndroidPatch</string>
     <string name="apm">APModul</string>
     <string name="super_key">SuperKey</string>
-    <string name="app_name" translatable="false">GundamSU</string>
+    <string name="app_name" translatable="false">FishSU</string>
     <string name="kpm">KPModul</string>
     <string name="reboot_recovery">Reboot ke Recovery</string>
     <string name="reboot">Mulai ulang</string>
@@ -368,4 +368,6 @@
     <string name="patch_error_title">!!Kesalahan!!</string>
     <string name="webui_download_complete">Telah diunduh %1$s</string>
     <string name="webui_download_failed">Gagal mengunduh: %1$s</string>
+    <string name="about_report_bug">Lapor Bug/Error</string>
+    <string name="about_report_bug_summary">Laporkan bug atau error ke pengembang</string>
 </resources>

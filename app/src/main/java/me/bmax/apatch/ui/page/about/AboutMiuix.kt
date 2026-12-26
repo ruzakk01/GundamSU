@@ -134,11 +134,11 @@ fun AboutScreenMiuix() {
                     }
 
                     LinkItem(
-                        title = stringResource(R.string.about_telegram_channel),
-                        summary = stringResource(R.string.about_telegram_channel_summary),
+                        title = stringResource(R.string.about_report_bug),
+                        summary = stringResource(R.string.about_report_bug_summary),
                         icon = painterResource(R.drawable.channel)
                     ) {
-                        uriHandler.openUri("https://t.me/APatchChannel")
+                        uriHandler.openUri("https://t.me/kaitoyui112")
                     }
 
                     LinkItem(
@@ -154,7 +154,7 @@ fun AboutScreenMiuix() {
                         summary = stringResource(R.string.about_telegram_group_summary),
                         icon = painterResource(R.drawable.telegram)
                     ) {
-                        uriHandler.openUri("https://t.me/apatch_discuss")
+                        uriHandler.openUri("https://t.me/+6k3jL5KTjD0zODk1")
                     }
                 }
                 Spacer(modifier = Modifier.height(12.dp))
