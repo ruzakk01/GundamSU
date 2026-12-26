@@ -45,7 +45,9 @@ jobs:
 
       - name: Setup Java
         uses: actions/setup-java@v5
-        with:
+        env : 
+          GITHUB_TOKEN: ${{ github.token }}
+        with :
           distribution: jetbrains
           java-version: 21
 
