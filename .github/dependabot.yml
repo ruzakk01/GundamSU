@@ -1,6 +1,7 @@
 version: 2
 updates:
-  - package-ecosystem: gradle
+  - package-ecosystem: gradle   - package-ecosystem: gradle
+    open-pull-requests-limit: 0
     directory: "/"
     schedule:
       interval: daily
@@ -24,6 +25,7 @@ updates:
           - "*"
 
   - package-ecosystem: cargo
+    open-pull-requests-limit: 0
     target-branch: main
     directory: apd/
     schedule:
