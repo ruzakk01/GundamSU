@@ -130,7 +130,7 @@ fun AboutScreenMiuix() {
                         summary = stringResource(R.string.about_github_summary),
                         icon = painterResource(R.drawable.github)
                     ) {
-                        uriHandler.openUri("https://github.com/bmax121/APatch")
+                        uriHandler.openUri("https://github.com/${BuildConfig.GITHUB_REPO}")
                     }
 
                     LinkItem(
@@ -142,11 +142,11 @@ fun AboutScreenMiuix() {
                     }
 
                     LinkItem(
-                        title = stringResource(R.string.about_weblate),
-                        summary = stringResource(R.string.about_weblate_summary),
-                        icon = painterResource(R.drawable.weblate)
+                        title = stringResource(R.string.about_releases),
+                        summary = stringResource(R.string.about_releases_summary),
+                        icon = painterResource(R.drawable.github)
                     ) {
-                        uriHandler.openUri("https://hosted.weblate.org/engage/APatch")
+                        uriHandler.openUri("https://github.com/${BuildConfig.GITHUB_REPO}/releases")
                     }
 
                     LinkItem(

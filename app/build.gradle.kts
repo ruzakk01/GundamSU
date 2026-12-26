@@ -118,6 +118,7 @@ android {
                 abiFilters("arm64-v8a")
             }
         }
+        buildConfigField("String", "GITHUB_REPO", "\"ruzakk01/GundamSU\"")
         buildConfigField("String", "buildKPV", "\"$kernelPatchVersion\"")
         base.archivesName = "FishSU_${managerVersionCode}_${managerVersionName}_${branchName}"
     }

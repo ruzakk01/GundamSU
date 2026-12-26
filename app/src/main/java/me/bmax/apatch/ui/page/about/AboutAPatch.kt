@@ -178,7 +178,7 @@ internal fun AboutScreenAPatch() {
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     APButton(
-                        onClick = { uriHandler.openUri("https://github.com/bmax121/APatch") },
+                        onClick = { uriHandler.openUri("https://github.com/${BuildConfig.GITHUB_REPO}") },
                         variant = APButtonVariant.Secondary,
                         modifier = Modifier.weight(1f),
                     ) {
@@ -197,18 +197,18 @@ internal fun AboutScreenAPatch() {
                     }
 
                     APButton(
-                        onClick = { uriHandler.openUri("https://hosted.weblate.org/engage/APatch") },
+                        onClick = { uriHandler.openUri("https://github.com/${BuildConfig.GITHUB_REPO}/releases") },
                         variant = APButtonVariant.Secondary,
                         modifier = Modifier.weight(1f),
                     ) {
                         APIcon(
-                            painter = painterResource(id = R.drawable.weblate),
+                            painter = painterResource(id = R.drawable.github),
                             contentDescription = null,
                             modifier = Modifier.size(18.dp),
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         APText(
-                            text = stringResource(id = R.string.about_weblate),
+                            text = stringResource(id = R.string.about_releases),
                             style = APatchTheme.typography.labelLarge,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,

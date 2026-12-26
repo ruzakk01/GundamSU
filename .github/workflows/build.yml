@@ -85,7 +85,6 @@ jobs:
       - name: Sign Release (v2 only)
         id: sign_app
         if: ${{ env.SIGNING_KEY != '' }}
-        continue-on-error: true
         env:
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
           BUILD_TOOLS_VERSION: ${{ env.BUILD_TOOL_VERSION }}
@@ -156,13 +155,15 @@ jobs:
       - name: Release apk
         env:
           SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
-        if: ${{ env.SIGNING_KEY != '' && github.ref_type == 'tag' }}
-        continue-on-error: true
+        if: ${{ env.SIGNING_KEY != '' && (github.ref_type == 'tag' || github.event_name == 'workflow_dispatch') }}
         uses: ncipollo/release-action@v1
         with:
           token: ${{ github.token }}
           tag: ${{ steps.parse_version.outputs.VERSION }}
+          commit: ${{ github.sha }}
           artifacts: ${{steps.sign_app.outputs.signedReleaseFile}}
+          artifactErrorsFailBuild: true
           generateReleaseNotes: true
           makeLatest: true
+          allowUpdates: true
           replacesArtifacts: true

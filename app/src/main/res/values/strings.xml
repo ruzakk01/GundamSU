@@ -412,4 +412,6 @@
     <string name="webui_download_failed">Download failed: %1$s</string>
     <string name="about_report_bug">Report Bug/Error</string>
     <string name="about_report_bug_summary">Send bug or error reports to the developer</string>
+    <string name="about_releases">Releases and changelog</string>
+    <string name="about_releases_summary">Download FishSU versions and read the changelog</string>
 </resources>
