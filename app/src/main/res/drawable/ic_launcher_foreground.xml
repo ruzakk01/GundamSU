@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+  <!-- Outer shield silhouette (original geometric mark, not Gundam artwork) -->
+  <path
+      android:pathData="M256,70 L404,146 L404,310 L256,442 L108,310 L108,146 Z"
+      android:fillColor="#FFFFFF"
+      android:strokeColor="#1C4587"
+      android:strokeWidth="10" />
+
+  <!-- Inner panel line -->
+  <path
+      android:pathData="M256,104 L372,162 L372,296 L256,398 L140,296 L140,162 Z"
+      android:fillColor="#00000000"
+      android:strokeColor="#1C4587"
+      android:strokeWidth="4" />
+
+  <!-- Diagonal red sash -->
+  <path
+      android:pathData="M148,196 L336,150 L364,206 L176,252 Z"
+      android:fillColor="#CC2229" />
+
+  <!-- Yellow accent dot -->
+  <path
+      android:pathData="M332,306 m-22,0 a22,22 0,1 1,44 0 a22,22 0,1 1,-44 0"
+      android:fillColor="#FFD500" />
+
+  <!-- Blue accent dot -->
+  <path
+      android:pathData="M186,330 m-14,0 a14,14 0,1 1,28 0 a14,14 0,1 1,-28 0"
+      android:fillColor="#1C4587" />
+</vector>
