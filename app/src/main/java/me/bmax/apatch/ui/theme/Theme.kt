@@ -31,8 +31,16 @@ fun MiuixAppTheme(
     keyColor: Color? = null,
     content: @Composable () -> Unit
 ) {
-    val isDark = isSystemInDarkTheme()
-    val controller = when (colorMode) {
+    val custom = me.bmax.apatch.theme.ThemeEngine.active(androidx.compose.ui.platform.LocalContext.current)
+    val isDark = custom?.dark ?: isSystemInDarkTheme()
+    val view = androidx.compose.ui.platform.LocalView.current
+    androidx.compose.runtime.SideEffect {
+        val w = (view.context as? android.app.Activity)?.window
+        if (w != null && custom != null) {
+            androidx.core.view.WindowCompat.getInsetsController(w, view).isAppearanceLightStatusBars = !custom.dark
+        }
+    }
+    val controller = when (custom?.let { if (it.dark) 2 else 1 } ?: colorMode) {
         1 -> ThemeController(ColorSchemeMode.Light)
         2 -> ThemeController(ColorSchemeMode.Dark)
         3 -> ThemeController(ColorSchemeMode.MonetSystem, keyColor = keyColor, isDark = isDark)
@@ -44,7 +52,10 @@ fun MiuixAppTheme(
         controller = controller,
         content = {
             UpdateCss()
-            content()
+            val base = MiuixTheme.colorScheme
+            MiuixTheme(colors = custom?.applyMiuix(base) ?: base) {
+                me.bmax.apatch.theme.Backdrop { content() }
+            }
         }
     )
 }
@@ -97,7 +108,7 @@ fun APatchAppTheme(
 
             UiMode.APatch -> APatchTheme(
                 darkThemeOverride = isInDarkTheme(),
-            ) { preservedContent(content) }
+            ) { me.bmax.apatch.theme.Backdrop { preservedContent(content) } }
         }
     }
 }

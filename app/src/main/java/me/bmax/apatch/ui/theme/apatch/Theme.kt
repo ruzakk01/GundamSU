@@ -213,7 +213,8 @@ fun APatchTheme(
         refreshTheme.postValue(false)
     }
 
-    val darkTheme = darkThemeOverride ?: if (darkThemeFollowSys) {
+    val custom = me.bmax.apatch.theme.ThemeEngine.active(context)
+    val darkTheme = custom?.dark ?: darkThemeOverride ?: if (darkThemeFollowSys) {
         isSystemInDarkTheme()
     } else {
         nightModeEnabled
@@ -232,9 +233,9 @@ fun APatchTheme(
     SystemBarStyle(darkMode = darkTheme)
 
     CompositionLocalProvider(
-        LocalAPatchColors provides colors,
+        LocalAPatchColors provides (custom?.applyTo(colors) ?: colors),
         LocalAPatchTypography provides DefaultAPatchTypography,
-        LocalAPContentColor provides colors.textPrimary,
+        LocalAPContentColor provides (custom?.applyTo(colors) ?: colors).textPrimary,
         LocalIndication provides APPressIndication,
     ) {
         MonetColorsProvider.UpdateCss()

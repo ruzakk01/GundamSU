@@ -104,7 +104,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.archz.gundamsu"
+        applicationId = "com.fishsu"
         minSdk = androidMinSdkVersion
         targetSdk = androidTargetSdkVersion
         versionCode = managerVersionCode

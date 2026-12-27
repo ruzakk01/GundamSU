@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "karang",
+  "name": "Karang",
+  "author": "FishSU",
+  "version": 1,
+  "description": "Terang hangat",
+  "dark": false,
+  "colors": {
+    "background": "#FFF6F4",
+    "backgroundElevated": "#FFE7E2",
+    "surface": "#FFE7E2",
+    "surfaceVariant": "#FFE7E2",
+    "surfaceDock": "#FFE7E2",
+    "textPrimary": "#321A18",
+    "textSecondary": "#73514D",
+    "accent": "#D94F45",
+    "onAccent": "#FFFFFF"
+  }
+}

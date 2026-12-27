@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "laut",
+  "name": "Laut Dalam",
+  "author": "FishSU",
+  "version": 1,
+  "description": "Biru laut gelap",
+  "dark": true,
+  "colors": {
+    "background": "#06141F",
+    "backgroundElevated": "#0E2433",
+    "surface": "#0E2433",
+    "surfaceVariant": "#0E2433",
+    "surfaceDock": "#0E2433",
+    "textPrimary": "#EAF6FF",
+    "textSecondary": "#9DB8CC",
+    "accent": "#35C2D6",
+    "onAccent": "#04151C"
+  }
+}

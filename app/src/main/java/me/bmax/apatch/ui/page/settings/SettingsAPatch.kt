@@ -215,6 +215,14 @@ fun SettingScreenAPatch(
                     )
                 }
 
+                val themeContext = LocalContext.current
+                ActionItem(
+                    title = "Toko Tema",
+                    summary = "Unduh, impor, dan terapkan tema",
+                    icon = Icons.Filled.Info,
+                    onClick = { themeContext.startActivity(android.content.Intent(themeContext, me.bmax.apatch.theme.ThemeStoreActivity::class.java)) }
+                )
+
                 // about
                 ActionItem(
                     title = stringResource(R.string.home_more_menu_about),

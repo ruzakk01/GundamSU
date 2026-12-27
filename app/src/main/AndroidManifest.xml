@@ -110,6 +110,7 @@
             </intent-filter>
         </receiver>
 
+        <activity android:name=".theme.ThemeStoreActivity" android:exported="false" />
     </application>
 
 </manifest>
